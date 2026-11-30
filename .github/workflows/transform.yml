@@ -904,6 +904,8 @@ jobs:
 
       - name: pedallerscorner.co.uk
         run: npm run transform -- pedallerscorner.co.uk
+      - name: drakeandmorgan.co.uk-the-refinery-new-street-square
+        run: npm run transform -- drakeandmorgan.co.uk-the-refinery-new-street-square
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
