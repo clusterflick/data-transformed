@@ -293,8 +293,6 @@ jobs:
         run: npm run transform -- myvue.com-wood-green
       - name: odeon.co.uk-acton
         run: npm run transform -- odeon.co.uk-acton
-      - name: odeon.co.uk-beckenham
-        run: npm run transform -- odeon.co.uk-beckenham
       - name: odeon.co.uk-greenwich
         run: npm run transform -- odeon.co.uk-greenwich
       - name: odeon.co.uk-haymarket
