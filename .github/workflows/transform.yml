@@ -1175,6 +1175,18 @@ jobs:
         run: npm run transform -- sevensisters.market
       - name: newriverstudios.com
         run: npm run transform -- newriverstudios.com
+      - name: arts.ac.uk-chelsea-college-of-arts
+        run: npm run transform -- arts.ac.uk-chelsea-college-of-arts
+      - name: raleighchapel.org
+        run: npm run transform -- raleighchapel.org
+      - name: 180studios.com
+        run: npm run transform -- 180studios.com
+      - name: calderbookshop.com
+        run: npm run transform -- calderbookshop.com
+      - name: workersplaytime.net
+        run: npm run transform -- workersplaytime.net
+      - name: margerystreetcommunityhall.com
+        run: npm run transform -- margerystreetcommunityhall.com
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
@@ -1543,6 +1555,12 @@ jobs:
       - name: stjohnsshirley.org.uk
         run: npm run transform -- stjohnsshirley.org.uk
 
+      - name: bowarts.org-lakeside-centre
+        run: npm run transform -- bowarts.org-lakeside-centre
+
+      - name: iiclondra.esteri.it
+        run: npm run transform -- iiclondra.esteri.it
+
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
         with:
@@ -1746,6 +1764,10 @@ jobs:
         run: npm run transform -- wiltons.org.uk
       - name: londonbridgecity.co.uk
         run: npm run transform -- londonbridgecity.co.uk
+      - name: somersethouse.org.uk
+        run: npm run transform -- somersethouse.org.uk
+      - name: hlsi.org.uk
+        run: npm run transform -- hlsi.org.uk
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
