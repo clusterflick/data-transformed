@@ -1768,6 +1768,8 @@ jobs:
         run: npm run transform -- somersethouse.org.uk
       - name: hlsi.org.uk
         run: npm run transform -- hlsi.org.uk
+      - name: stjohnsleytonstone.church
+        run: npm run transform -- stjohnsleytonstone.church
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
