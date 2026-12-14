@@ -1069,8 +1069,6 @@ jobs:
         run: npm run transform -- oslohackney.com
       - name: perivalehive.co.uk
         run: npm run transform -- perivalehive.co.uk
-      - name: woolwich.works
-        run: npm run transform -- woolwich.works
       - name: ucl.ac.uk-garwood-lecture-theatre
         run: npm run transform -- ucl.ac.uk-garwood-lecture-theatre
       - name: southwark.gov.uk-nunhead-library
@@ -1452,6 +1450,14 @@ jobs:
         run: npm run transform -- hackney.gov.uk-haggerston-community-centre
       - name: instagram.com-ridleyroadsocialclub
         run: npm run transform -- instagram.com-ridleyroadsocialclub
+      - name: camden.gov.uk-highgate-library
+        run: npm run transform -- camden.gov.uk-highgate-library
+      - name: marestreetmarket.com-kings-cross
+        run: npm run transform -- marestreetmarket.com-kings-cross
+      - name: thekef.org.uk
+        run: npm run transform -- thekef.org.uk
+      - name: hopscotchtap.com
+        run: npm run transform -- hopscotchtap.com
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
@@ -1770,6 +1776,8 @@ jobs:
         run: npm run transform -- hlsi.org.uk
       - name: stjohnsleytonstone.church
         run: npm run transform -- stjohnsleytonstone.church
+      - name: woolwich.works
+        run: npm run transform -- woolwich.works
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
