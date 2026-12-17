@@ -1462,6 +1462,10 @@ jobs:
         run: npm run transform -- thekef.org.uk
       - name: hopscotchtap.com
         run: npm run transform -- hopscotchtap.com
+      - name: theoldtimberstore.co.uk
+        run: npm run transform -- theoldtimberstore.co.uk
+      - name: timeand-space.co
+        run: npm run transform -- timeand-space.co
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
