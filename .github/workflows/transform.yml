@@ -1468,8 +1468,8 @@ jobs:
         run: npm run transform -- timeand-space.co
       - name: pushkinhouse.org
         run: npm run transform -- pushkinhouse.org
-      - name: instagram.com-theblackkitchenldn
-        run: npm run transform -- instagram.com-theblackkitchenldn
+      - name: theblackkitchen.co.uk
+        run: npm run transform -- theblackkitchen.co.uk
       - name: stmaryatfinchley.org.uk
         run: npm run transform -- stmaryatfinchley.org.uk
 
