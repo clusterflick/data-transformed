@@ -1466,6 +1466,8 @@ jobs:
         run: npm run transform -- theoldtimberstore.co.uk
       - name: timeand-space.co
         run: npm run transform -- timeand-space.co
+      - name: pushkinhouse.org
+        run: npm run transform -- pushkinhouse.org
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
