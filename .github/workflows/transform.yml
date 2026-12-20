@@ -1468,6 +1468,8 @@ jobs:
         run: npm run transform -- timeand-space.co
       - name: pushkinhouse.org
         run: npm run transform -- pushkinhouse.org
+      - name: instagram.com-theblackkitchenldn
+        run: npm run transform -- instagram.com-theblackkitchenldn
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
