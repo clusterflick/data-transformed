@@ -1189,6 +1189,18 @@ jobs:
         run: npm run transform -- boxpark.co.uk-croydon
       - name: westbournegrovechurch.org
         run: npm run transform -- westbournegrovechurch.org
+      - name: padelsocial.club-paddington
+        run: npm run transform -- padelsocial.club-paddington
+      - name: padelsocial.club-earls-court
+        run: npm run transform -- padelsocial.club-earls-court
+      - name: padelsocial.club-the-o2
+        run: npm run transform -- padelsocial.club-the-o2
+      - name: ridleyroadmarketbar.com
+        run: npm run transform -- ridleyroadmarketbar.com
+      - name: blinkink.co.uk
+        run: npm run transform -- blinkink.co.uk
+      - name: kingsarmswandsworth.co.uk
+        run: npm run transform -- kingsarmswandsworth.co.uk
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
