@@ -1201,6 +1201,12 @@ jobs:
         run: npm run transform -- blinkink.co.uk
       - name: kingsarmswandsworth.co.uk
         run: npm run transform -- kingsarmswandsworth.co.uk
+      - name: slateworks.co.uk
+        run: npm run transform -- slateworks.co.uk
+      - name: studiovoltaire.org
+        run: npm run transform -- studiovoltaire.org
+      - name: thebellpub.co.uk
+        run: npm run transform -- thebellpub.co.uk
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
