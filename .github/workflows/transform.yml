@@ -1484,6 +1484,10 @@ jobs:
         run: npm run transform -- theblackkitchen.co.uk
       - name: stmaryatfinchley.org.uk
         run: npm run transform -- stmaryatfinchley.org.uk
+      - name: effrasocial.co.uk
+        run: npm run transform -- effrasocial.co.uk
+      - name: barkingriverside.london-visitor-centre
+        run: npm run transform -- barkingriverside.london-visitor-centre
 
       - name: Upload Artifacts
         uses: actions/upload-artifact@v7
